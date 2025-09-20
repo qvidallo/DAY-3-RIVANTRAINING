@@ -1,0 +1,32 @@
+enable
+config t
+int g1
+ip addr dhcp
+no shut
+exit
+
+
+config t
+logging on
+logging host 208.8.8.133 transport udp port 9001
+logging trap informational
+
+sh ip int br
+do sh ip int br
+root
+
+n8n.io <<-- ai workflow (API)
+siem <<-- alert tool (logs)
+
+
+analytics>discover
+event.noduke:"cisco"
+
+minimum req 8gb siem (core 2 - 2 or 4)
+
+
+wazzuh
+	<directories realtime="yes" report_changes="yes" check_all="yes">C:\Users\Administrator\Desktop\QUINCY42</directories>
+
+ELASTIC -->> for network
+WAZUH -->> endpoint
